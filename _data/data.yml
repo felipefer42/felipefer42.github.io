@@ -761,6 +761,14 @@ phd_msc_committees:
       - MSc Project Proposal Evaluation
 
     committees:
+      - student: "Candidate: André de Souza"
+        title: "On the Hunt for Multimessenger Transients: Wide-Field Optical Follow-up of Gravitational-Wave Events"
+        type: PhD Thesis Defense
+        location: Centro Brasileiro de Pesquisas Físicas
+        date: 23/Nov/2026
+        link:
+        description: Committee's member
+        
       - student: "Candidate: Camilla Mylena de Sousa da Silva"
         title: "Atmosferas de exoplanetas rochosos: detectabilidade, modelagem, atmosfera primária e secundária (escape e reposição) e habitabilidade."
         type: PhD Qualifying Examination
@@ -1926,6 +1934,30 @@ event-participation:
     title_ptbr: Participações Passadas
     intro:
     events:  
+      - title: "Exame de Proposta de Dissertação - Matheus Agenor Gomes da Costa"
+        link: ""
+        date: 10/Dec/2026
+        location: São José dos Campos, Brasil
+        country-code: br
+        state-code: br-sp
+        contribution: Advisor
+        contrib-icon: 
+        upcoming: true
+        
+      - title: "2026"
+        year-mark: true
+        upcoming: false
+
+      - title: "Gaia DR4 - Release Papers discussion"
+        link: ""
+        date: 07-08/Dec/2026
+        location: Remote meeting
+        country-code: br
+        state-code: 
+        contribution: Paper presentation
+        contrib-icon: 
+        upcoming: false
+        
       - title: "LARIM2026: Latin-America Regional IAU Meeting "
         link: ""
         date: 30/Nov-04/Dec/2026
@@ -1934,15 +1966,11 @@ event-participation:
         state-code: 
         contribution: Talk
         contrib-icon: 
-        upcoming: true
-        
-      - title: "2026"
-        year-mark: true
         upcoming: false
-
+        
       - title: "Defesa de Doutorado: André de Souza"
         link: ""
-        date: 27/Mar/2025
+        date: 23/Nov/2026
         location: Remote meeting
         country-code: br
         state-code: 
